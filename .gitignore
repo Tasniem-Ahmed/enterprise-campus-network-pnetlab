@@ -1,0 +1,15 @@
+# VM images, licenses and secrets
+*.qcow2
+*.vmdk
+*.iso
+*.ova
+*.bin
+iourc*
+.env
+*.pem
+*.key
+# Obsidian and OS files
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
